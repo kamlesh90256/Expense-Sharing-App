@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build output
+dist/
+server/dist/
+client/dist/
+build/
+*.log
+
+# Environment files
+.env
+.env.*
+server/.env
+client/.env
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# npm / yarn / pnpm
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Coverage / test
+coverage/
+server/coverage/
+client/coverage/
+
+# Misc
+*.tmp
+*.swp
+*.swo
